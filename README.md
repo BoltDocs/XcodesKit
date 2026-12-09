@@ -5,7 +5,7 @@ XcodesKit is the shared Swift package that powers XcodesOrg apps. It contains th
 ## Requirements
 
 - macOS 13 or newer
-- Swift 6.0 or newer
+- Swift 6.2 or newer
 
 ## Package
 
